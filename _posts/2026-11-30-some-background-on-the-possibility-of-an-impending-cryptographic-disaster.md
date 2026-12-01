@@ -11,7 +11,9 @@ AI is very good at math. Why care about this? What is the most immediate applica
 
 [Cryptography](https://en.wikipedia.org/wiki/Cryptography) is a field of computer science and math concerned with "secure communication": ensuring that information is private among some set of participants, and that those participants can trust the provenance of the information, in various senses.
 
-Most of the techniques for doing this rely on certain math problems being "easy to pose and difficult to solve" (cryptographers call these [one-way functions](https://en.wikipedia.org/wiki/One-way_function)). For example, it's easy to multiply two large prime numbers, and difficult to [factor](https://en.wikipedia.org/wiki/Integer_factorization) the resulting number.
+Most of the techniques for doing this rely on certain math problems being "easy to pose[^1] and difficult to solve" (cryptographers call these [one-way functions](https://en.wikipedia.org/wiki/One-way_function)). For example, it's easy to multiply two large prime numbers, and difficult to [factor](https://en.wikipedia.org/wiki/Integer_factorization) the resulting number.
+
+[^1]: In this post I use the word "pose" somewhat loosely, to include checking proposed solutions to the problem
 
 But there's a big problem with this, which is that there are basically no problems that are *proven* to be easy to pose and difficult to solve, in the relevant ways. There are only problems that are easy to pose, which we suspect might be difficult to solve. Nobody has yet found a way to solve them easily, and in some cases there are heuristic reasons to think that they might be difficult to solve even far into the future, but in principle someone could show up tomorrow with an algorithm that makes them easy.
 
@@ -43,7 +45,7 @@ Personally I would be very surprised if we ended up fully in this world. My sens
 
 Sometimes people talk about "[complexity classes](https://en.wikipedia.org/wiki/Complexity_class)" like [P](https://en.wikipedia.org/wiki/P_(complexity)), [BQP](https://en.wikipedia.org/wiki/BQP), and [NP](https://en.wikipedia.org/wiki/NP_(complexity)), which describe how worst-case problem difficulty scales with problem size. But consider what really happens in the most-surprising world, where [P=NP](https://en.wikipedia.org/wiki/P_versus_NP_problem), i.e. there are no problems that are:
 
-- "easy to pose and verify" (theoretically speaking: they take only a [polynomial amount of time](https://en.wikipedia.org/wiki/Time_complexity#Polynomial_time) to check as the problem gets bigger), and
+- "easy to pose" (theoretically speaking: they take only a [polynomial amount of time](https://en.wikipedia.org/wiki/Time_complexity#Polynomial_time) to check as the problem gets bigger), and
 - "hard to solve" (theoretically speaking: they cannot be solved in a polynomial amount of time).
 
 Even if we're in this world, which I think most computer scientists would be shocked by, it may be that there are problems that are:
