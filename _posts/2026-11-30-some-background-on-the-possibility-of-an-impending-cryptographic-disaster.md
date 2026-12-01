@@ -52,7 +52,7 @@ Sometimes people talk about "[complexity classes](https://en.wikipedia.org/wiki/
 
 Even if we're in this world, which I think most computer scientists would be shocked by, it may be that there are problems that are:
 
-- "easy to pose" (practically speaking: they can be posed with ordinary computer hardware), but
+- "easy to pose" (practically speaking: they can be checked with ordinary computer hardware), but
 - "hard to solve" (practically speaking: they cannot be solved with even astronomical amounts of computer hardware).
 
 [Donald Knuth](https://en.wikipedia.org/wiki/Donald_Knuth), one of the most famous computer scientists in the world, has even [indicated that he thinks we are probably in this world](https://www.informit.com/articles/article.aspx?p=2213858&seqNum=17), where P=NP but many problems have huge exponents and can't be practically solved. (Algorithms like this, which are fast in theory but useless in practice, are sometimes called "[galactic algorithms](https://en.wikipedia.org/wiki/Galactic_algorithm)".)
