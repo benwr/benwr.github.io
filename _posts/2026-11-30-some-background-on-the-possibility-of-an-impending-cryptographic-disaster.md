@@ -5,15 +5,17 @@ date: November 30, 2026
 location: Berkeley
 ---
 
-AI is very good at math. Why care about this? What is the most immediate application of math to the real world? I think it is cryptography.
+AI is very good at math. Why care about this? What is the most immediate application of math to the real world? I think it is cryptography.[^1]
+
+[^1]: To be clear, I think there are much much bigger reasons to care about AI being superhuman at math; this is just the most immediate one right now.
 
 ## Cryptography
 
 [Cryptography](https://en.wikipedia.org/wiki/Cryptography) is a field of computer science and math concerned with "secure communication": ensuring that information is private among some set of participants, and that those participants can trust the provenance of the information, in various senses.
 
-Most of the techniques for doing this rely on certain math problems being "easy to pose[^1] and difficult to solve" (cryptographers call these [one-way functions](https://en.wikipedia.org/wiki/One-way_function)). For example, it's easy to multiply two large prime numbers, and difficult to [factor](https://en.wikipedia.org/wiki/Integer_factorization) the resulting number.
+Most of the techniques for doing this rely on certain math problems being "easy to pose[^2] and difficult to solve" (cryptographers call these [one-way functions](https://en.wikipedia.org/wiki/One-way_function)). For example, it's easy to multiply two large prime numbers, and difficult to [factor](https://en.wikipedia.org/wiki/Integer_factorization) the resulting number.
 
-[^1]: In this post I use the word "pose" somewhat loosely, to include checking proposed solutions to the problem
+[^2]: In this post I use the word "pose" somewhat loosely, to include checking proposed solutions to the problem
 
 But there's a big problem with this, which is that there are basically no problems that are *proven* to be easy to pose and difficult to solve, in the relevant ways. There are only problems that are easy to pose, which we suspect might be difficult to solve. Nobody has yet found a way to solve them easily, and in some cases there are heuristic reasons to think that they might be difficult to solve even far into the future, but in principle someone could show up tomorrow with an algorithm that makes them easy.
 
@@ -39,7 +41,7 @@ In such a world, people might quickly stop using the internet for things requiri
 
 If we lost all cryptographically secure communications, you might no longer be able to buy things online. You might no longer be able to use online banking. You might be less able to trust that [your email is really from the person it says it's from](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail). You might not be able to [trust software you download](https://en.wikipedia.org/wiki/Code_signing). The internet would probably still be quite useful, and its physical security might be trustworthy enough as long as you didn't mind the government and your ISP seeing your communications. But a lot of its current value would probably be lost.
 
-## Takeaways
+## How screwed are we?
 
 Personally I would be very surprised if we ended up fully in this world. My sense, from reading and talking to knowledgeable people, is that it would be very surprising if we totally lost [hash-based](https://en.wikipedia.org/wiki/Hash-based_cryptography) or [symmetric](https://en.wikipedia.org/wiki/Symmetric-key_algorithm) cryptography. Even if the problems we're currently using turn out to be easy to solve, surely there are *some* problems that are hard to solve.
 
