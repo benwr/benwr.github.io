@@ -43,8 +43,8 @@ Personally I would be very surprised if we ended up fully in this world. My sens
 
 Sometimes people talk about "[complexity classes](https://en.wikipedia.org/wiki/Complexity_class)" like [P](https://en.wikipedia.org/wiki/P_(complexity)), [BQP](https://en.wikipedia.org/wiki/BQP), and [NP](https://en.wikipedia.org/wiki/NP_(complexity)), which describe how worst-case problem difficulty scales with problem size. But consider what really happens in the most-surprising world, where [P=NP](https://en.wikipedia.org/wiki/P_versus_NP_problem), i.e. there are no problems that are:
 
-- "easy to pose" (theoretically speaking: they take only a [polynomial amount of time](https://en.wikipedia.org/wiki/Time_complexity#Polynomial_time) as the problem gets bigger), and
-- "hard to solve" (theoretically speaking: they take exponentially more time as the problem gets bigger).
+- "easy to pose and verify" (theoretically speaking: they take only a [polynomial amount of time](https://en.wikipedia.org/wiki/Time_complexity#Polynomial_time) to check as the problem gets bigger), and
+- "hard to solve" (theoretically speaking: they cannot be solved in a polynomial amount of time).
 
 Even if we're in this world, which I think most computer scientists would be shocked by, it may be that there are problems that are:
 
